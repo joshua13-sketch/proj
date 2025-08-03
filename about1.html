@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&" />
+</head>
+<style>
+     *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box; 
+        /* border: thin solid green;   */
+    }
+     .cont{
+        box-sizing: border-box;
+        width: 100%;
+        background-color: white;
+        /* height: 12vh; */
+        font-size: 17px;
+        padding: 20px;
+        /* border: thick solid black; */
+        position: sticky;
+        border-bottom: thin solid black;
+        /* border-b; */
+        top: 0;
+        /* color: white; */
+    }
+    .ind{
+        width: 50%;
+        /* border:  thin solid blue; */
+    }
+   
+    .san{
+        display: flex;
+        width: 30%;
+        align-items: center;
+    }
+    .on{
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        font-size: 24px;
+        /* margin-left: 50px; */
+    }
+    .and{
+        display: flex;
+        width: 80%;
+        justify-content: space-between;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .per{
+        display: flex;
+        align-items: center;
+        
+    }
+    .cont2{
+        width: 100%;
+    }
+
+    .cont2 img{
+        width: 100%;
+    }
+
+    
+    .cont3{
+        width: 100%;
+        /* height: 120vh; */
+        /* border: thin solid black; */
+
+    }
+    .wer{
+        font-size: 50px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        box-sizing: border-box;
+        width: 80%;
+        margin: 50px auto;
+        /* margin-left: 150px;
+        margin-top: 25px; */
+    }
+    .vy{
+        box-sizing: border-box;
+        /* border: thin solid black; */
+        width: 80%;
+        /* height: 150px; */
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 60px;
+        font-weight: 400;
+        line-height: 1.2;
+        margin: 30px auto;
+        /* margin-top: 20px; */
+    }
+    .cont4{
+        background-color: #e8e8e8;
+        width: 100%;
+        box-sizing: border-box;
+        padding-bottom: 10px;
+        /* height: 110vh; */
+    }
+    .felix{
+        display: flex;
+        width: 25%; 
+        padding-top: 40px;
+        padding-left: 50px;
+        justify-content: left;
+    
+        justify-content: space-around;
+    }
+    .line{
+        width: 90%;
+        margin: auto;
+        box-sizing: border-box;
+        border: thin solid black;
+        margin-top: 25px;
+    }
+    .hg{
+        line-height: 3; 
+    }
+    .bliq{
+        display: flex;
+        justify-content: space-around;
+        
+    }
+    .ui{
+        width: 10%;
+        display: flex;
+        margin-left: 50px;
+    }
+    .men{
+        width: 90%;
+        display: flex;
+        margin: auto    ;
+        justify-content: space-between;
+    }
+    .dan{
+        display: flex;
+        align-items: center;
+    }
+
+    .yu{
+        width: 50%;
+        display: flex;
+        /* border: thick solid black; */
+    }
+
+    .yu img{
+        width: 100%;
+    }
+
+    .j{
+        display: flex;
+        /* border: thick solid red; */
+        align-items: center;
+        width: 60%;
+    }
+    .add{
+        margin: 30px auto;
+        width: 100%;
+        
+        /* border: thin solid black; */
+    }
+
+    .yu span{
+        display: none;
+    }
+    .en{
+        display: flex;
+        justify-content: space-between;
+        width: 90%;
+        margin: auto;
+    }
+    .west{
+        width: 80%;
+        display: flex;
+        margin: 40px 10px;
+    }
+    .hid{
+        display: flex;
+        justify-content: space-between;
+    }
+    .hid h3{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .hid span{
+        display: none;
+    }
+
+    @media (max-width:1200px) {
+    .cont{
+        font-size: 15px;
+    }  
+    .per{
+        display: flex;
+        flex-direction: column;
+        align-items: baseline;
+    }
+    .san{
+        width: 40%;
+    }
+
+    .j{
+        border-bottom: thin solid black;
+        border-bottom-width: 100%;
+    }
+
+    .felix{
+        width: 30%;
+    }
+
+     }
+     @media (max-width:900px){
+       .and{
+        display: none;
+       } 
+       .san{
+        width: 60%;
+        justify-content: space-between;
+        
+       }
+       .yu img{
+        display: none;
+       }
+       
+
+       .bliq ul{
+        display: none;
+       }
+
+       .bliq{
+        display: flex;
+        flex-direction: column;
+        margin: auto 30px;
+       }
+
+       .felix{
+        width: 40%;
+       }
+       
+
+       .yu span{
+        display: block;
+        width: 100%;
+       }
+       .j{
+        justify-content: space-between;
+       }
+       .wer{
+        width: 90%;
+        font-size: 30px;
+       }
+       .vy{
+        width: 90%;
+        font-size: 25px;
+       }
+       .cont4{
+        width: 100%;
+
+       }
+       .felix{
+        width: 60%;
+       }
+
+       .en{
+        display: none;
+       }
+
+       .ui{
+        margin: auto 20px;
+       }
+       .hid span{
+        display: block;
+       }
+
+       /* .connet p{
+        display: none;
+       } */
+     }
+</style>
+<body>
+     <div class="cont">
+        <div class="ind">
+            <div class="per">
+        <div class="san">
+            <div class="j">
+        <div class="yu">
+            <span class="material-symbols-outlined">
+menu
+</span>
+        <img src="./multimidea/youtube logo.png" alt="">            
+        </div>
+        <div class="on">
+            <p>YouTube<p>
+        </div>
+        </div>
+        </div>
+        <div class="and">
+            <div>
+                <p>How YouTube works</p>
+            </div>
+            <div>
+                <p>Creators</p>
+            </div>
+            <div><p>Culture&Trends</p></div>
+            <div><p>Blog</p></div>
+        </div>
+        </div>
+        </div>
+  </div>
+  <div class="cont2">
+        <img src="./multimidea/many images.webp" alt="">
+  </div>
+  <div class="cont3">
+    <div class="wer">
+        <h1>About YouTube</h1>
+    </div>
+    <div class="vy">
+        <p>Our mission is to give everyone a voice and show them the world.</p>
+       <p class="add"> We believe that everyone deserves to have a voice, and that the world is a better place when we listen, share and build community through our stories.</p>
+    </div>
+
+  </div>
+  <div class="cont4">
+    <div class="felix">
+    <div>
+        <p>Connect</p>
+    </div>
+    <div>
+        <img src="./multimidea/twitter.svg" alt="" width="20px">
+    </div>
+    <div>
+        <img src="./multimidea/instagram.svg" alt="" width="20px">
+    </div>
+    <div>
+        <img src="./multimidea/facebook.svg" alt="" width="20px">
+    </div>
+    </div>
+    <div class="line"></div>
+    <div class="bliq">
+        <div class="hg">
+            <div class="hid">
+                <h3>About YouTube</h3>
+                <div><span class="material-symbols-outlined" style="margin-top: 10px;">keyboard_arrow_up</span></div>
+                </div>
+            <ul>About</ul>
+            <ul>Blog</ul>
+            <ul>How Youtube works</ul>
+            <ul>Jobs</ul>
+            <ul>Press</ul>
+            <ul>Youtube culture and trends</ul>
+            <ul>NFL Sunday ticket</ul>
+            <ul></ul>
+        </div>
+         <div class="hg">
+            <div class="hid">
+                <h3>Products</h3>
+                <div><span class="material-symbols-outlined" style="margin-top: 10px;">keyboard_arrow_up</span></div>
+                </div>
+            <ul>Youtube kids</ul>
+            <ul>Youtube Music</ul>
+            <ul>Youtube originals</ul>
+            <ul>YouTube podcasts</ul>
+            <ul>Youtube premium</ul>
+            <ul>Youtube select</ul>
+            <ul>Youtube studio</ul>
+            <ul>Youtube TV</ul>
+        </div>
+         <div class="hg">
+          <div class="hid">
+                <h3>For Business</h3>
+                <div><span class="material-symbols-outlined" style="margin-top: 10px;">keyboard_arrow_up</span></div>
+                </div>
+            <ul>Devlopers</ul>
+            <ul>YouTube advertising</ul>
+            
+        </div>
+         <div class="hg">
+           <div class="hid">
+                <h3>For Creators</h3>
+                <div><span class="material-symbols-outlined" style="margin-top: 10px;">keyboard_arrow_up</span></div>
+                </div>
+            <ul>Creating for Youtube kids</ul>
+            <ul>Creator research</ul>
+            <ul>Creator Services Directory</ul>
+            <ul>YouTube artists</ul>
+            <ul>YouTube creators</ul>
+            <ul>Youtube NextUp</ul>
+            <ul>Youtube VR</ul>
+            <ul></ul>
+        </div>
+         <div class="hg">
+           <div class="hid">
+                <h3>Our commitments</h3>
+                <div><span class="material-symbols-outlined" style="margin-top: 10px;">keyboard_arrow_up</span></div>
+                </div>
+            <ul>Creators for Change</ul>
+            <ul>CSAI Match</ul>
+            
+        </div>
+        
+    </div>
+     <div class="line"></div>
+     <div class="west">
+     <div class="ui">
+      <div>
+        <img src="./multimidea/youtube logo.png" alt="" width="30px" style="padding-top: 5px;">            
+        </div>
+        <div class="on">
+            <p>YouTube<p>
+        </div>
+        </div>
+        <div class="en">
+        <div class="men">
+            <div><p>Policies & Safety</p></div>
+            <div><p>Copyright</p></div>
+            <div><p>Brand Guidelines</p></div>
+            <div><p>Privacy</p></div>
+            <div><p>Terms</p></div>
+        </div>
+        <div class="dan">
+            <div>
+                <img src="./multimidea/ mark.svg" alt="" width="30px">
+            </div>
+            <div>
+                <p>Help</p>
+            </div>
+        </div>
+        </div>
+        </div>
+        
+
+  </div>
+    
+</body>
+</html>

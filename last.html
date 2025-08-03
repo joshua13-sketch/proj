@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&"/>
+</head>
+<style>
+      *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        /* border: thin solid green; */
+    }
+     .cont{
+        box-sizing: border-box;
+        width: 100%;
+        background-color: #212121;
+        padding: 20px;
+        /* height: 10vh; */
+        border: thin solid white;
+        color: white;
+        border-top: none;
+        border-left: none;
+        border-right: none;
+    }
+    .men{
+        display: none;
+    }
+    .fer{
+        display: flex;
+        justify-content: space-between;
+        width: 90%;
+        /* gap: 50px; */
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        padding-top: 15px;
+        padding-left: 20px;
+    }
+    .first{
+        width: 100%;
+        /* height: 660vh; */
+        box-sizing: border-box;
+        /* border: thick solid red; */
+        background-color: #212121;
+    }
+    
+    .hen{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: white;
+        width: 100%;
+        margin: 30px 20px;
+        font-size: 70px;
+        /* margin-left: 40px;
+        padding-top: 40px;  */
+    }
+      .ren{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: white;
+        width: 90%;
+        margin: auto 20px;
+        /* height: 15vh; */
+        font-size: 16px;
+        /* margin-left: 40px;
+        margin-top: 40px; */
+        font-weight: 500;
+        /* padding-top: 40px; */
+    }
+     .vid{
+        display: flex;
+        justify-content: space-between;
+        width: 80%;
+    }
+    .utu{
+        width: 550px;
+        /* border-radius: 90px; */
+         /* overflow-x: auto; */
+        scrollbar-width: none;
+        margin-top: 60px;
+         flex-shrink: 0;
+    }
+    .cant{
+        width: 90%;
+        margin: 80px auto;
+        padding: 20px 20px;
+        /* height: 100vh; */
+        box-sizing: border-box;
+        background-color: black;
+        /* position: relative; */
+    }
+    .yer{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: white;
+        margin-top: 150px;
+        line-height: 2;
+    }
+    .wer{
+        display: flex;
+       gap: 30px;
+        width: 90%;
+        margin: 30px 150px;
+        /* margin-top: 60px; */
+        /* gap: 50px; */
+        /* margin-left: 100px; */
+    }
+    .ser{
+        /* margin-top: 60px; */
+        width: 400px;
+        /* align-items: start; */
+
+
+    }
+    .dor1{
+        box-sizing: border-box;
+        width: 50%;
+        /* height: 20vh; */
+        /* border:  thin solid white; */
+        line-height: 1.2;
+        font-size: 40px;
+    }
+    .dor2{
+        box-sizing: border-box;
+        width: 70%;
+        /* height: 10vh; */
+        /* border:  thin solid white; */
+        line-height: 1.5;
+        font-size: 18px;
+        font-weight: 500;
+    }
+    .ar{
+        display: flex;
+    } 
+
+.ar{
+        display: flex;
+        /* width: 40%; */
+        /* border: thin solid black; */
+        margin-top: 20px;
+    } 
+    .und{
+    width: 100%;
+    /* height: 5vh; */
+    border: thin solid white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    /* margin-left: 500px; */
+    /* margin-top: 40px; */
+}
+.did{
+    width: 80%;
+    line-height: 1.2;
+}
+.tif{
+    margin-top: 10px;
+    line-height: 1.4;
+}
+.how{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    color: white;
+    width: 30%;
+    text-align: center;
+    /* border:  thin solid white; */
+    margin:auto;
+}
+.top{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:white;
+    /* border: thin solid black; */
+    width: 30%;
+    text-align: center;
+    margin: auto;
+    font-size: 23px;
+}
+.frex{
+    display: flex;
+   
+}
+.fex1{
+    display: flex;
+     justify-content: space-between;
+     width: 73%;
+     /* border: thin solid white; */
+     margin: 70px auto;
+}
+.frex h3{
+    color: white;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.frex p{
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 90%;
+    font-size: 15px;
+}
+.creators{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    color: white;
+    width: 40%;
+    text-align: center;
+    margin:  20px auto;
+    /* border: thin solid white; */
+}
+.round{
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.circle{
+    width: 40px;
+    box-sizing: border-box;
+    background-color: black;
+    height: 40px;
+    color: white;
+    border-radius: 40px;
+}
+.circle2{
+    width: 40px;
+    box-sizing: border-box;
+    background-color: black;
+    height: 40px;
+    margin-top: 20px;
+    color: white;
+    border-radius: 40px;
+}
+.bend{
+    margin-top: 24px;
+
+}
+.it{
+    padding: 10px 10px;
+}
+.id{
+    padding: 10px 10px;
+    background-color: red;
+    border-radius: 40px;
+}
+.fad{
+    display: flex;
+}
+.all{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    width: 60%;
+}
+.fexa{
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+    margin: 40px 80px;
+}
+.no{
+    margin-top: 20px;
+}
+li{
+    line-height: 1.5;
+}
+.arr{
+    display: flex;
+    color: white;
+    margin-top: 40px;
+}
+.f1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    color: white;
+    width: 40%;
+    /* width: 10%; */
+    /* border: thin solid white; */
+}
+.f2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    width: 80%;
+    /* border: thin solid white; */
+    /* width: 28%; */
+    /* text-align: justify; */
+    margin-top: 10px;
+    color: white;
+}
+.f3{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    width: 90%;
+    /* width: 30%; */
+    /* border: thin solid white; */
+    color: white;
+    margin-top: 15px;
+}
+.f4{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    color: blue;
+    /* width: 20%; */
+    /* border: thin solid white; */
+    font-weight: 500;
+    margin-top: 15px;
+}
+.line{
+    width: 80%;
+    border: thin solid white;
+    margin-top: 20px;
+}
+.lest{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: auto 40px;
+}
+.contain{
+    width: 100%;
+    background-color: black;
+    color: white;
+    padding-bottom: 10px;
+    /* height: 100vh; */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+.liner{
+    width: 90%;
+    border: thin solid white;
+    box-sizing: border-box;
+    margin: auto;  
+
+}
+.contain img{
+    width: 20px;
+    background-color: white;
+}
+.items{
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 20px;
+    /* border: thin solid white; */
+    width: 22%;
+    padding: 20px 70px;
+}
+.rit{
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 40px 80px;
+}
+.unda{
+    line-height: 2;
+}
+.unda p{
+    font-size: 15px;
+    font-weight: bold;
+    width: 100%;
+    /* border:  thin solid white; */
+}
+.unda ul{
+    font-size: 14px;
+    width: 100%;
+    line-height: 3;
+    /* border: thin solid white; */
+}
+.hidd{
+    display: flex;
+    gap: 40px;
+    display: block;
+}
+.hidd span{
+    display: none;
+}
+.ins{
+    display: flex;
+}
+.log{
+    display: flex;
+}
+.space{
+    display: flex;
+}
+.log2{
+    display: flex;
+}
+.sw1{
+    display: flex;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 25px;
+}
+.sw2{
+    display: flex;
+    gap: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+}
+.sw3{
+    display: flex;
+    /* gap: 20px; */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+}
+.sw4{
+    display: flex;
+    gap: 30px;
+    /* gap: 20px; */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+}
+.ram{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin-left: 70px;
+    /* font-size: 14px; */
+    /* margin: 50px 100px; */
+}
+    
+    @media (max-width:900px) {
+        .idd{
+            display: block;
+        }
+         .vid{
+            flex-direction: column-reverse;
+        }
+        .hen{
+            font-size: 50px;
+        }
+        .wer{
+            flex-direction: column-reverse;
+        }
+         .men{
+            display: block;
+        }
+        .idd{
+            display: none;
+        }
+        .far{
+        flex-direction: column;
+        }
+        .rate{
+        flex-direction: column;
+        }
+        .fex1{
+            flex-direction: column;
+        }
+        .how{
+            width: 60%;
+            font-size: 16px;
+        }
+        .fexa{
+            flex-direction: column;
+        }
+        .lest{
+            flex-direction: column;
+        }
+        .rit{
+            flex-direction:column;
+            
+        }
+        .unda ul{
+            display: none;
+        }
+        .hidd{
+            /* display: block; */
+            display: flex;
+            line-height: 6;
+        }
+        .hidd span{
+            display: block;
+            line-height: 4;
+            /* margin-top: 20px; */
+        }
+        .utu{
+            width: 400px;
+        }
+        .cant{
+            width: 75%;
+            /* margin: 0%; */
+        }
+      
+
+        
+    }
+    
+    @media (max-width:1200px) {
+       .fez{
+        flex-direction: column;
+       }
+       .dond{
+        width: 80%;
+        text-align: center;
+        align-items: center;
+        /* justify-content: center; */
+       }
+       .temp{
+        justify-content: baseline;
+       }
+        .how{
+            width: 60%;
+            font-size: 16px;
+        }
+        .top{
+            width: 60%;
+            font-size: 16px;
+        }
+        .creators{
+            width: 60%;
+            font-size: 14px;
+        }
+        .fexa{
+            flex-direction:column;
+        }
+        .items{
+            width: 60%;
+        }
+        .ser{
+            width: 50%;
+        }
+          .wer{
+            flex-direction: column-reverse;
+        }
+        iframe{
+            width: 80%;
+        }
+        .did{
+            width: 60%;
+        }
+        .all{
+            width: 100%;
+        }
+        .ram{
+            flex-direction: column;
+            line-height: 3;
+            /* display: block; */
+        }
+        .ram p{
+            font-size: 13px;
+        }
+        .ram img{
+            display: none;
+        }
+       
+        
+    }
+      @media (max-width:400px) {
+        .utu{
+            width: 200px;
+        }
+        .hen{
+            width: 40%;
+            font-size: 15px;
+        }
+    }
+</style>
+<body>
+     <div class="cont">
+              
+        <div class="fer">
+            <div class="ins">
+              <div class="men">
+                      <span class="material-symbols-outlined">
+menu
+</span>
+            </div>
+            <div>
+                <img src="./multimidea/Youtube creators.svg" alt="">
+            </div></div>
+            <div class="idd">
+                <p>Welcome, creators</p>
+            </div>
+            <div class="idd">
+                <p>Partner Program</p>
+            </div>
+            <div class="idd">
+                <p>How things work</p>
+            </div>
+            <div class="idd">
+                <p>Top questions</p>
+            </div>
+             <div>
+        <span class="material-symbols-outlined">search</span>
+        </div>
+        </div>
+        </div>
+        </div>
+    </div>
+    <div class="first">
+        <div class="vid">
+        <div>
+            <h1 class="hen">Everything <br>you need to <br>create on <br> YouTube</h1>
+            <p class="ren">No matter what kind of information, advice, or help you’re looking for, this is the spot.</p>
+        </div>
+          <div>
+            <video src="./multimidea/videos ututbe.mp4" class="utu" controls></video>
+        </div>
+        </div>
+         <div class="cant">
+            <div class="wer">
+            <div>
+                <img src="./multimidea/bordflower.webp" alt=""  class="ser">
+            </div>
+            <div class="yer">
+                <div class="did">
+                <p>FEATURED</p>
+                <h1>Start your earning journey earlier</h1>
+                <p class="tif">Get excited for the new ways creators can make money with YouTube Shorts.</p>
+            <div class="ar">
+                <p style="font-size: 17px;font-weight: 500;">See all the details</p>
+             <span class="material-symbols-outlined">arrow_forward</span></div>
+            </div>
+            </div>
+            </div>
+            </div>
+            <div class="how">
+                <h1>How things work</h1>
+            </div>
+            <div class="fex1">
+            <div class="frex">
+                <div>
+                    <img src="./multimidea/airplane.svg" alt="">
+                </div>
+                <div>
+                <h3>Getting started on YouTube</h3>
+                <p>Everything you need to create and  manage a channel</p></div>
+            </div>
+            <div>
+                <div class="frex">
+                  <div><img src="./multimidea/hand.svg" alt=""></div>
+                  <div>  
+                  <h3>Building your community</h3>
+                    <p>Tips and tricks to find, nurture and build  an audience.</p></div>
+                </div>
+            </div>
+            </div>
+            
+             <div class="fex1">
+            <div class="frex">
+                <div>
+                    <img src="./multimidea/money.svg" alt="">
+                </div>
+                <div>
+                <h3>How to make money on Youtube</h3>
+                <p>Explore all ways you can get paid on YouTube.</p></div>
+            </div>
+            <div>
+                <div class="frex">
+                  <div><img src="./multimidea/stick.svg" alt=""></div>
+                  <div>  
+                  <h3>Growing your channel</h3>
+                    <p>Tools to help you create, connect and grow.</p></div>
+                </div>
+            </div>
+            </div>
+            
+             <div class="fex1">
+            <div class="frex">
+                <div>
+                    <img src="./multimidea/book.svg" alt="">
+                </div>
+                <div>
+                <h3>Policies and Guidelines</h3>
+                <p>Get the explanations behind the rules.</p></div>
+            </div>
+            <div>
+                <div class="frex">
+                  <div><img src="./multimidea/cup.svg" alt=""></div>
+                  <div>  
+                  <h3>How to get involved</h3>
+                    <p>How we support, recognize and  and celebrate creators.</p></div>
+                </div>
+            </div>
+            </div>
+            <div class="top">
+                <h2>Top questions</h2>
+            </div>
+            <div class="creators">
+                <p>Creators have questions and we've got answers. We've compiled the most common questions that we get with answers, plus links to helpful how tos and Help Centre articles. So that you can get all the info that you need, fast.</p>
+            </div>
+            <div class="fexa">
+            <div class="round">
+            <div class="fad">
+                <div class="circle"><p class="id">01</p></div>
+                <p>How do I start creating on YouTube?</p>
+            </div>
+            <div class="fad">
+                <div class="circle2"><p class="it">02</p></div>
+                <p class="bend">How do I make money on YouTube?</p>
+            </div>
+              <div class="fad">
+                <div class="circle2"><p class="it">03</p></div>
+                <p class="bend">How do I grow my channel?</p>
+            </div>
+              <div class="fad">
+                <div class="circle2"><p class="it">04</p></div>
+                <p class="bend">How does the agorithm work?</p>
+            </div>
+              <div class="fad">
+                <div class="circle2"><p class="it">05</p></div>
+                <p class="bend">How do I fixed a hacked account?</p>
+            </div>
+            </div>
+            <div class="all">
+             <div>
+                    <iframe width="680" height="392" src="https://www.youtube.com/embed/aKydtOXW8mI" title="How to Create a YouTube Channel &amp; Customize It (Creator Basics)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen ></iframe>
+                </div>
+                <div>
+                    <p>There are a few ways to get started on YouTube. We offer up different formats and functionalities, giving you the flexibility to create everything from Shorts, which are vertical videos that run 60 seconds or less, to longer form videos.</p>
+                </div>
+                <div class="no">
+                    <p>No matter what you're creating, you'll need to start by creating a YouTube Channel.</p>
+                </div>
+                <div class="no"><li>First you need to sign in to YouTube using a Google Account.</li></div>
+                <div><li>Once you're signed in, click 'Create Account', and choose whether it's for you or for your business.</li></div>
+                <div><li>You can then create a YouTube channel on your account, upload videos, leave comments and create Shorts and playlists.</li></div>
+                <div class="no"><p>Next, you'll want to upload your videos!</p></div>
+                <div class="no"><li>Uploading is easy. You just sign in to your YouTube account and then click on the 'Create' icon.</li></div>
+                <div><li>If you're planning to upload a longer form video, select 'upload video' and then choose your desired video file – you can upload 15 files at a time!</li></div>
+                <div><li>If you'd like <span style="color: blue;"> to upload a YouTube Short</span>, you'll need to be signed in to YouTube mobile, where you'll tap 'Create' and then 'Create a Short'. From here you can either upload a video from your camera roll or create using our suite of lightweight tools.</li></div>
+                <div class="arr">
+                <div><p>See all questions</p></div>
+                 <div>
+                         <span class="material-symbols-outlined">arrow_forward</span>
+                    </div></div>
+
+
+
+            </div>
+            </div>
+            <div class="top">
+                <h1>Resources</h1>
+            </div>
+            <div class="lest">
+            <div>
+                <div>
+                    <img src="./multimidea/learn.webp" alt="" width="70px">
+                </div>
+                <p class="f1">Learn</p>
+                            <p class="f2">From getting started to improving your channel's performance, these resources help you continue to learn and grow.</p>
+                            <div class="line"></div>
+                            <p class="f3">Updates, news and education from experts and creators.</p>
+                            <p class="f4">YouTube Creators channel</p>
+            </div>
+            <!-- <div class="2"></div> -->
+             <div>
+                <div>
+                    <img src="./multimidea/plierb.webp" alt="" width="70px">
+                </div>
+                <p class="f1">Support</p>
+                            <p class="f2">If you have a problem, we're here to help you solve it. Fix upload problems, troubleshoot account issues and more.</p>
+                            <div class="line"></div>
+                            <p class="f3">Get the breakdown on the topics that are most important to creators.</p>
+                            <p class="f4">Help centre</p>
+                            <div class="line"></div>
+                            <p class="f3">The place to ask questions and provide feedback.</p>
+                            <p class="f4">Community forum</p>
+            </div>
+            <!-- <div class="3"></div> -->
+              <div>
+                <div>
+                    <img src="./multimidea/glove.webp" alt="" width="70px">
+                </div>
+                <p class="f1">Connect</p>
+                            <p class="f2">Ask questions, find answers and understand more about YouTube via our social channels and email.</p>
+                            <div class="line"></div>
+                            <p class="f3">The latest tools, tips and inspiration for creators like you.</p>
+                            <p class="f4">@YouTubecreators</p>
+                            <div class="line"></div>
+                            <p class="f3">Real-time answers. Available in: English, Español, Português, Deutsch, Français, Pусский, 日本語 and Bahasa Indonesia.</p>
+                            <p class="f4">@Team YouTube</p>
+                            <p class="f3">Get the latest information and resources in your inbox.</p>
+                            <p class="f4">YouTube emails</p>
+            </div>
+            </div>
+            <!-- <div class="last"></div> -->         
+        </div>
+         <div class="contain">
+            <div class="items">
+                <div><p>Connect</p></div>
+                <div>
+                    <img src="./multimidea/x twitt.svg" alt="">
+                </div>
+                <div>
+                    <img src="./multimidea/instagram.svg" alt="">
+                </div>
+                <div>
+                    <img src="./multimidea/facebook.svg" alt="">
+                </div>
+                </div>
+                  <div class="liner"></div>
+                  <div class="rit">
+                    <div class="unda">
+                        <div class="hidd"><p>About YouTube</p>
+                          <div>
+                    <span class="material-symbols-outlined">
+        keyboard_arrow_up
+        </span>
+        </div>
+                        </div>
+                        <ul>About</ul>
+                        <ul>Blog</ul>
+                        <ul>How YouTube works</ul>
+                        <ul>Jobs</ul>
+                        <ul>Press</ul>
+                        <ul>YouTube Culture & Trends</ul>
+                        <ul>NFL Sunday Ticket</ul>
+                    </div>
+                    <!-- <div class="2"></div> -->
+                      <div class="unda">
+                       <div class="hidd"><p>Products</p>
+                          <div>
+            <span class="material-symbols-outlined">
+        keyboard_arrow_up
+        </span>
+        </div>
+                        </div>
+                        <ul>YouTube kids</ul>
+                        <ul>YouTube Music</ul>
+                        <ul>YouTube Originals</ul>
+                        <ul>YouTube Podcasts</ul>
+                        <ul>YouTube Premium</ul>
+                        <ul>YouTube Select</ul>
+                        <ul>YouTube Studio</ul>
+                        <ul>YouTube TV</ul>
+                    </div>
+                     <!-- <div class="3"></div> -->
+                      <div class="unda">
+                        <div class="hidd"><p>For Business</p>
+                          <div>
+            <span class="material-symbols-outlined">
+        keyboard_arrow_up
+        </span>
+        </div>
+                        </div>
+                        <ul>Developers</ul>
+                        <ul>YouTube Advertising</ul>
+                    </div>
+                     <!-- <div class="4"></div> -->
+                      <div class="unda">
+                      <div class="hidd"><p>For Creators</p>
+                          <div>
+            <span class="material-symbols-outlined">
+        keyboard_arrow_up
+        </span>
+        </div>
+                        </div>
+                        <ul>Creating for YouTube kids</ul>
+                        <ul>Creator Research</ul>
+                        <ul>Creator Services Directory</ul>
+                        <ul>YouTube Artists</ul>
+                        <ul>YouTube Creators</ul>
+                        <ul>YouTube Next Up</ul>
+                        <ul>YouTube VR</ul>
+                    </div>
+                     <!-- <div class="5"></div> -->
+                      <div class="unda">
+                       <div class="hidd"><p>Our commitments</p>
+                          <div>
+            <span class="material-symbols-outlined">
+        keyboard_arrow_up
+        </span>
+        </div>
+                        </div>
+                        <ul>Creators for change</ul>
+                        <ul>CSAI Match</ul>
+                  </div>
+
+
+
+    </div>
+    <div class="liner"></div>
+    <div class="ram">
+    <div class="sw1">
+   <div><img src="./multimidea/youtube logo.png" alt=""></div>
+   <p>YouTube</p></div>
+   <div class="sw2">
+   <div><p>Policy&Safety</p></div>
+   <div><p>Copyright</p></div>
+   <div><p>Brand Guidelines</p></div></div>
+   <div class="sw4">
+   <div><p>Privacy</p></div>
+   <div><p>Terms</p></div></div>
+   <div class="sw2">
+    <div class="sw3"><img src="./multimidea/question mark.svg" alt="" width="20px" style="border-radius: 90px;">
+    <p>Help</p></div>
+    <p>English(Nigeria)</p>
+     <div>
+            <span class="material-symbols-outlined">
+keyboard_arrow_down
+</span>
+        </div>
+
+    </div>
+    
+          <!-- <div>
+            <span class="material-symbols-outlined">
+keyboard_arrow_down
+</span>
+        </div> -->
+   </div>
+    
+</div>
+           
+            
+           
+
+    
+</body>
+</html>

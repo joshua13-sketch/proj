@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&" />
+
+</head>
+<style>
+     * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        /* border: thin solid red; */
+    }
+     .cont {
+        box-sizing: border-box;
+        width: 100%;
+
+        color: white;
+        /* border: thin solid white; */
+        height: 21vh;
+        background-color: rgb(15, 15, 15);
+        position: sticky;
+        top: 0;
+        padding: 20px 10px 20px 30px;
+    }
+     .fex {
+        display: flex;
+        gap: 20px;
+    }
+
+    .i {
+        display: flex;
+        width: 10%;
+    }
+
+    .b {
+        /* border: thin solid white; */
+        /* margin-top: -5px; */
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 10px;
+    }
+    .rect-1{
+        background-color:rgb(15, 15, 15);
+        border: thin solid white;
+        border-radius: 40px;
+        width: 100%;
+        /* border-end-end-radius: 0; */
+        height: 6vh;
+        border-top-right-radius: 0;
+         border-bottom-right-radius: 0;
+
+    }
+    .rect p{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin:5px 10px;
+
+    }
+
+    .rect {
+         background-color:rgb(33, 33, 33);
+        border: thin solid white;
+        border-radius: 40px;
+        width: 550px;
+        /* border-end-end-radius: 0; */
+        height: 6vh;
+    }
+    .fex1{
+        display: flex;
+        justify-content: space-between;
+        width: 95%;
+        /* margin-top: 10px; */
+    }
+    .mic{
+        width: 45px;
+        height: 45px;
+         background-color:rgb(33, 33, 33);
+        border-radius: 50px;
+    }
+     .circ-j{
+        width: 35px;
+        height: 35px;
+        background-color: green;
+        border-radius: 35px;
+        padding: 2px 13px;
+    }
+    .circ-j p{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+    }
+     .plus{
+        width: 100px;
+        height: 35px;
+         background-color:rgb(33, 33, 33);
+        border-radius: 30px;
+    }
+    .mic span{
+        margin: 8px 8px;
+    }
+    .fex-2{
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+    }
+    .plus p{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .fex-3{
+        display: flex;
+        /* justify-content: space-between; */
+        padding: 5px 8px;;
+    }
+    .main-f{
+        display: flex;
+        gap: 20px;
+    }
+    .rex{
+        display: flex;
+        justify-content: space-between;
+        width: 95%;
+    }
+    .log{
+        width: 30px;
+        height: 30px;
+    }
+    .cant{
+        width: 80%;
+        height: 5vh;
+        /* border: thin solid white; */
+        box-sizing: border-box;
+        /* background-color: white; */
+        margin: 10px 250px;
+    }
+    .ang{
+        /* border: thin solid white; */
+        
+        overflow-x: scroll;
+        scrollbar-width: none;
+        width: 100%;
+        flex-shrink: 0;
+    }
+    .rodi{
+        width: 100%;
+    }
+
+
+    .rod {
+        width: 100%;
+        padding: 5px 10px;
+        background-color: #333029;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        border-radius: 10px;
+        font-weight: 500;
+        font-size: 14px;
+        display: flex;
+        color: white;
+        /* border: none; */
+        border: thin solid black;
+        flex-shrink: 0;
+    }
+    .hy {
+        display: flex;
+        gap: 8px;
+        width: 100%;
+        /* border: thin solid red; */
+        padding: 5px;
+    
+
+    }
+    .hud{
+        display: none;
+    }
+    .container2 {
+        width: 20%;
+        /* height: 0vh; */
+        box-sizing: border-box;
+        border-right: thin solid white;
+        background-color: rgb(15, 15, 15);
+        color: white;
+        padding-bottom: 500px;
+        /* border: thin solid white; */
+        /* margin-top: 130px; */
+        /* overflow-y: auto; */
+        /* position: fixed; */
+        /* height: 160vh; */
+    }
+     .container2:hover {
+        overflow-y: auto;
+
+
+    }
+    .container3 {
+        width: 80%;
+        /* height: 100vh; */
+        overflow-y: auto;
+        box-sizing: border-box;
+        background-color: rgb(15, 15, 15);
+        
+        /* border: thin solid red; */
+    }
+    .ul{
+        display: flex;
+    }
+    .top {
+        font-size: 16px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-weight: 500;
+        margin-left: 20px;
+
+    }
+     .cv {
+        display: flex;
+        /* line-height: 2; */
+        gap: 30px;
+    }
+    .cv1 {
+        display: flex;
+        /* line-height: 2; */
+        justify-content: space-between;
+        width: 40%;
+        margin-left: 15px;
+    }
+    .cv2 {
+        display: flex;
+        /* line-height: 2; */
+        justify-content: space-between;
+        width: 40%;
+        display: none;
+        margin-left: 15px;
+    }
+    .cv:hover{
+        box-sizing: border-box;
+        width: 200px;
+        height: 6vh;
+        border-radius: 10px;
+        background-color: #333029;
+        padding-left: 6px;
+
+    }
+     .cv1:hover{
+        box-sizing: border-box;
+        width: 200px;
+        height: 6vh;
+        border-radius: 10px;
+        background-color: #333029;
+        /* padding-left: 6px; */
+
+    }
+    .liner{
+        width: 90%;
+        border: thin solid white;
+        margin-top: 20px;
+    }
+    .ull{
+        margin-top: 14px;
+        display: flex;
+    }
+    .ull:hover{
+        box-sizing: border-box;
+        width: 200px;
+        height: 6vh;
+        border-radius: 10px;
+        background-color: #333029;
+        padding-left: 6px;
+
+    }
+     .op {
+        font-size: 12px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-weight: 500;
+        /* margin-left: 20px; */
+        color: rgb(207, 201, 201);
+        text-decoration: none;
+    }
+
+    .qw {
+        display: flex;
+        gap: 10px;
+
+    }
+    .the{
+        margin-top: 10px;
+    }
+    .qye {
+        display: flex;
+        /* gap: 6px; */
+        justify-content: space-between;
+        color: white;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-left: 10px;
+    }
+     .qye2{
+        display: flex;
+        justify-content: space-between;
+        margin-left: 10px;
+        /* width: 100%; */
+        width: 95%;
+        gap: 6px;
+        /* width: 95%; */
+    }
+    .qye2 p{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: white;
+        margin-left: 10px;
+    }
+    .gret{
+        display: flex;
+        justify-content: space-between;
+        font-weight: 500;
+    }
+    .gret3{
+        display: flex;
+        gap: 6px;
+        /* justify-content: space-between; */
+        font-weight: 500;
+    }
+    .gret2{
+        display: flex;
+        gap: 5px;
+        font-size: 14px;
+    }
+    .but1{
+        border-radius: 20px;
+        background-color: black;
+        color: rgb(11, 11, 236);
+        border: thin solid white;
+        padding: 8px 50px;
+        font-weight: bold;
+    }
+     .but2{
+        border-radius: 20px;
+        background-color: rgb(36, 36, 124);
+        color: rgb(56, 162, 255);
+        border: thin solid white;
+        padding: 8px 50px;
+        font-weight: bold;
+    }
+    .saf{
+        display: flex;
+        gap: 10px;;
+        margin-top: 10px;
+    }
+    iframe{
+        border-radius: 10px;
+        margin-top: 20px;
+    }
+    
+
+
+    @media (max-width:1200px) {
+        .rect{
+            display: none;
+        }
+        .cant{
+            margin-left: 10px;
+        }
+        .mic{
+            display: none;
+        }
+        .hud{
+            display: block;
+        }
+        .cant{
+            display: block;
+        }
+          .circ-j{
+            display: none;
+        }
+        
+        
+    }
+    @media (max-width:1300px) {
+       .cv{
+            display: none;
+            
+        }
+        .ull span{
+            display: none;
+        }
+        .cv1{
+            flex-direction: column;
+            /* justify-content: space-between; */
+            font-size: 13px;
+        }
+        .qw{
+            display: none;
+        }
+        .op{
+            display: none;
+        }
+        .liner{
+            display: none;
+        }
+        .h{
+            display: none;
+        }
+        .cv2{
+            display: block;
+        }
+        .container2{
+            width: 20%;
+        }
+       
+
+        
+    }
+    @media (max-width:1100px) {
+        .container2{
+            display: none;
+        }
+        .container3{
+            width: 100%;
+        }
+        .noti{
+            display: none;
+        }
+        .plus{
+            display: none;
+        }
+         .qye{
+            /* justify-content: space-between;
+            width: 80%; */
+        }
+        .vid3{
+            display: none;
+        }
+        .vid4{
+            display: none;
+        }
+        .vid5{
+            display: none;
+        }
+    }
+    @media (max-width:500px) {
+        .qye{
+            flex-direction: column;
+        }
+        .qye span{
+            display: none;
+        }
+        .qye2{
+            flex-direction: column;
+        }
+        .qye2 span{
+            display: none;
+        }
+        
+    }
+    @media (max-width:850px) {
+        .qye{
+            justify-content: center;
+            gap: 20px;
+        }
+    }
+   @media (max-width:2000px) {
+    .qye{
+        justify-content: left;
+        gap: 20px;
+    }
+    
+   }
+
+   
+
+
+
+   
+
+
+</style>
+<body>
+    <div class="cont">
+        <div class="rex">
+        <div class="fex">
+                <div>
+                    <span class="material-symbols-outlined">menu</span>
+                </div>
+                <div class="i">
+                    <img src="./multimidea/ logo.png" alt="" class="log">
+                    <p style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; font-size: 18px;
+             font-weight: bold;">
+                        YouTube</p>
+                    <p class="b">NG</p>
+                </div>
+            </div>
+            <div class="fex-2">
+            <div class="rect">
+                <div class="fex1">
+                <div class="rect-1">
+                     <p>Search</p>
+                     </div>
+                      <div>
+                            <span class="material-symbols-outlined">
+                                search
+                            </span>
+                        </div>
+                        </div>
+                     
+                    </div>
+                  <div class="mic">
+                            <span class="material-symbols-outlined">
+                                mic
+                            </span>
+                        </div>
+                        </div>
+                        <div class="main-f">
+                              <div class="hud"><span class="material-symbols-outlined"> search</span></div>
+                                   <div class="hud"><span class="material-symbols-outlined"> mic</span></div>
+                            <div class="plus">
+                                <div class="fex-3">
+                                <div>         
+                       <div> <span class="material-symbols-outlined">add </span></div>
+                                </div>
+                                <div><p>Create</p></div>
+                                </div>
+                            </div>
+                             <div>
+                   <div class="noti"> <span class="material-symbols-outlined">  notifications </span></div>
+                            </div>
+                            <div class="circ-j">
+                            <p>J</p>
+                         </div>
+
+                        </div>
+                    </div>
+                     <div class="cant">
+                        <div class="ang">
+                <div class="hy">
+                    <div class="rodi"><button class="rod" style="color: black; background-color: white;">All</button></div>
+                       <div> <a href="http://127.0.0.1:5501/blogl.html"><button class="rod">Blog</button></div></a>
+                       <div> <a href="http://127.0.0.1:5501/about1.html"><button class="rod">About</button></div></a>
+                       <div> <a href="http://127.0.0.1:5501/last.html"><button class="rod">Creator</button></div></a>
+                       <div> <a href="http://127.0.0.1:5501/create.html"><button class="rod">Developer</button></div></a>
+                        <div><button class="rod">Dubbing</button></div>
+                    <div><button class="rod">Music</button></div>
+                    <div><button class="rod"><p>Action&nbsp;thrillers</p></button></div>
+                    <div><button class="rod">Akshay&nbsp;Kumar</button></div>
+                    <div><button class="rod">Ajay&nbsp;Devgn</button></div>
+                    <div><button class="rod">Live</button></div>
+                    <div><button class="rod">Reverberation</button></div>
+                    <div><button class="rod">ACP&nbsp;Paradyuman</button></div>
+                    <div><button class="rod">Patlu</button></div>
+                    <div><button class="rod">World&nbsp;cup</button></div>
+                    <div><button class="rod">Sketch&nbsp;comedy</button></div>
+                    <div><button class="rod">World&nbsp;cup</button></div>
+                    <div><button class="rod">Drama&nbsp;cup</button></div>
+                    <div><button class="rod">Desired&nbsp;Doue</button></div>
+                    <div><button class="rod">Mr&nbsp;Beast</button></div>
+                    <div><button class="rod">Premier&nbsp;League</button></div>
+                    <div><button class="rod">India&nbsp;movie</button></div>
+                    <div><button class="rod">Cristiano&nbsp;Ronaldo</button></div>
+                    <div><button class="rod">Spanish&nbsp;laliga</button></div>
+                    <div><button class="rod">Nolly&nbsp;wood</button></div>
+                    <div><button class="rod">Highlight&nbsp;films</button></div>
+                    <div><button class="rod">Masala&nbsp;films</button></div>
+                    <div><button class="rod">Presentations</button></div>
+                    <div><button class="rod">Basketball</button></div>
+                    <div><button class="rod">Presentations</button></div>
+                    <div><button class="rod">Sport&nbsp;videos&nbsp;game</button></div>
+                    <div><button class="rod">Memes</button></div>
+                    <div><button class="rod">Recently&nbsp;uploaded</button></div>
+                    <div><button class="rod">Rapping</button></div>
+                    <div><button class="rod">New&nbsp;to&nbsp;you</button></div>
+                    <div><button class="rod">Comedian</button></div>
+                    <div><button class="rod">Italian&nbsp;videos&nbsp;</button></div>
+                    <div><button class="rod">Tennis</button></div>
+                    <div><button class="rod">Mr&nbsp;Beast</button></div>
+                </div>
+                </div>
+                     </div>
+               </div>
+               <div class="ul">
+                <div class="container2">
+                    <div class="top">
+                         <div class="cv1">
+                        <span class="material-symbols-outlined">
+                            home
+                        </span>
+                        <p style="">Home</p>
+                    </div>
+                        <div class="cv1" style="margin-top: 10px;">
+                            <span class="material-symbols-outlined">auto_read_play</span>
+                            <p>Shorts</p>
+                        </div>
+                          <div style="margin-top: 10px;">
+                        <div class="cv1">
+                            <span class="material-symbols-outlined">
+                                subscriptions
+                            </span>
+                            <p  style="width: 50%;">Subscriptions</p>
+                        </div>
+                    </div>
+                    <div class="cv2">
+                        <span class="material-symbols-outlined">
+                account_child</span>
+                <p>You</p>
+                    </div>
+                    <div class="liner"></div>
+                     <div class="ull">
+                            <div>
+                                <p class="h">You</p>
+                            </div>
+                            <div>
+                                <span class="material-symbols-outlined">
+                                    chevron_right
+                                </span>
+                            </div>
+                        </div>
+                         <div class="cv">
+                            <span class="material-symbols-outlined">
+                                history
+                            </span>
+                            <p style="">History</p>
+                        </div>
+                        
+                        <div style="margin-top: 10px;">
+                            <div class="cv">
+                                <span class="material-symbols-outlined">
+                                    menu_open
+                                </span>
+                                <p>Playlists</p>
+                            </div>
+                        </div>
+                         <div style="margin-top: 10px;">
+                            <div class="cv">
+                                <span class="material-symbols-outlined">
+                                    schedule
+                                </span>
+                                <p>Watch later</p>
+                            </div>
+                        </div>
+                         <div style="margin-top: 10px;">
+                            <div class="cv">
+                                <span class="material-symbols-outlined">
+                                    thumb_up
+                                </span>
+                                <p>Liked videos</p>
+                            </div>
+                        </div>
+                        <div class="liner"></div>
+                         <div class="ul">
+                                <div style="margin-top: 10px;">
+                                    <p class="h">Explore</p>
+                                </div>
+                            </div>
+                             <div class="cv" style="margin-top: 10px;">
+                                <span class="material-symbols-outlined">
+                                    local_fire_department
+                                </span>
+                                <p style="">Trending</p>
+                            </div>
+                              <div style="margin-top: 10px;">
+                                <div class="cv">
+                                    <span class="material-symbols-outlined">
+                                        music_note
+                                    </span>
+                                    <p>Music</p>
+                                </div>
+                            </div>
+                            <div style="margin-top: 10px;">
+                                <div class="cv">
+                                    <span class="material-symbols-outlined">
+                                        videogame_asset
+                                    </span>
+                                    <p>Gaming</p>
+                                </div>
+                            </div>
+                             <div style="margin-top: 10px;">
+                                <div class="cv">
+                                    <span class="material-symbols-outlined">
+                                        newspaper
+                                    </span>
+                                    <p>News</p>
+                                </div>
+
+                            </div>
+                              <div style="margin-top: 10px;">
+                                <div class="cv">
+                                    <span class="material-symbols-outlined">
+                                        trophy
+                                    </span>
+                                    <p>Sports</p>
+                                </div>
+
+                            </div>
+                            <div class="liner"></div>
+                             <div style="margin-top: 10px;">
+                                    <p class="h">More from Youtube</p>
+                                </div>
+                                 <div class="cv" style="margin-top: 10px;">
+                                        <div>
+                                            <img src="./multimidea/youtube logo.png" alt="" width="25px">
+                                        </div>
+                                        <div>
+                                            <p>YouTube Premium</p>
+                                        </div>
+                                    </div>
+                                     <div class="cv" style="margin-top: 10px;">
+                                            <div>
+                                                <img src="./multimidea/youtube music icon crrop.jpg" alt="" width="25px">
+                                            </div>
+                                            <div>
+                                                <p>YouTube Music</p>
+                                            </div>
+                                        </div>
+                                        <div class="cv" style="margin-top: 8px;">
+                                                <div>
+                                                    <img src="./multimidea/youtube kids icon crop.jpg" alt="" width="25px">
+                                                </div>
+                                                <div>
+                                                    <p>YouTube Kids</p>
+                                                </div>
+
+                                            </div>
+                                            <div class="liner"></div>
+                                              <div class="cv" style="margin-top: 10px;">
+                                                    <span class="material-symbols-outlined">
+                                                        settings
+                                                    </span>
+                                                    <p style="">Settings</p>
+                                                </div>
+                                                 <div class="cv" style="margin-top: 10px;">
+                                                        <span class="material-symbols-outlined">
+                                                            flag
+                                                        </span>
+                                                        <p>Reports History</p>
+                                                    </div>
+                                                    <div style="margin-top: 10px;">
+                                                    <div class="cv">
+                                                        <span class="material-symbols-outlined">
+                                                            help
+                                                        </span>
+                                                        <p>Help</p>
+                                                    </div>
+                                                </div>
+                                                <div style="margin-top: 10px;">
+                                                    <div class="cv">
+                                                        <span class="material-symbols-outlined">
+                                                            feedback
+                                                        </span>
+                                                        </span>
+                                                        <p>Send feedback</p>
+                                                    </div>
+                                                </div>
+                                                <div class="liner"></div>
+                                                 <div class="qw">
+                                                        <div>
+                                                            <a class="op" href="">
+                                                                About
+                                                            </a>
+                                                        </div>
+                                                        <div>
+                                                            <a class="op" href="">
+                                                                Press
+                                                            </a>
+                                                        </div>
+                                                        <div>
+                                                            <a class="op" href="">
+                                                                Copyright
+                                                            </a>
+                                                        </div>
+
+                                                    </div>
+                                                 <div class="qw">
+                                                        <div>
+                                                            <a class="op" href="">
+                                                                Contact us
+                                                            </a>
+                                                        </div>
+                                                        <div>
+                                                            <a class="op" href="">
+                                                                Creators
+                                                            </a>
+                                                        </div>
+                                                        <div>
+                                                            <a class="op" href="">
+                                                                Advertise
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                    <div>
+                                                        <a class="op" href="">
+                                                            Developers
+                                                        </a>
+                                                    </div>
+                                                      <div class="the">
+                                                        <div class="qw">
+                                                            <div>
+                                                                <a class="op" href="">
+                                                                    Terms
+                                                                </a>
+                                                            </div>
+                                                            <div>
+                                                                <a class="op" href="">
+                                                                    Privacy
+                                                                </a>
+                                                            </div>
+                                                            <div>
+                                                                <a class="op" href="">
+                                                                    Policy & Safety
+                                                                </a>
+                                                            </div>
+
+                                                        </div>
+                                                        <div>
+                                                            <a class="op" href="">
+                                                                How Youtube works
+                                                            </a>
+                                                        </div>
+                                                        <div>
+                                                            <a class="op" href="">
+                                                                Test New features
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                    <div class="the">
+                                                     <div class="op">
+                                                        <p>© 2025 Google LLC</p>
+                                                    </div>
+                                                    </div>
+                                                    
+                            
+                            
+                            
+                        
+                    </div>
+
+                </div>
+                <div class="container3">
+                    <div class="qye">
+                    <div class="vid1">
+                        <iframe width="340" height="250" src="https://www.youtube.com/embed/Nn7ygInIrEc"
+                            title="How To Get More Views On YouTube (2025 Update) #seo" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+                            style="border-radius: 20px;  border-radius: 10px;"></iframe>
+                           <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/g-logo.png" alt="">
+                            <p>From drowning to astounding: Ace <br>your next assignment with...</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <div class="gret2">
+                            <div style="margin-left: 45px;"><p>Sponspored.</p></div>
+                            <div><p>Grammarly</p></div>
+                            </div>
+                            <div class="saf">
+                                <div><button class="but1">Watch</button></div>
+                                <div><button class="but2">Download</button></div>
+                            </div>
+                    </div>
+                     <div class="vid2">
+                        <iframe width="340" height="250" src="https://www.youtube.com/embed/FX-iHsmlWRE"
+                            title="No Views? No Subscribers? TURN THIS OFF NOW" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/live logo.png" alt="">
+                            <p>Irl Stream in Slovakia sk</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>IShowSpeed<br>125k watching</p>
+                            <img src="./multimidea/rectangular live.png" alt="">
+                    </div>
+                    <div class="vid3">
+                        <iframe width="340" height="250" src="https://www.youtube.com/embed/Ec18vXsDHYU"
+                            title="Hi Me In 3 Years" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                              <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/v-logo.png" alt="">
+                            <p>The World's Shortest YouTube Shorts</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Igor</p>
+                            <p>365K views. 4 months ago</p>
+                    </div>
+                </div>
+                <div>
+                    <img src="./multimidea/shorts icon.png" alt="" width="10%" style="margin-left: 20px;">
+                </div>
+                <div class="qye2">
+                  <div class="vid1">
+                        <iframe width="200" height="320" src="https://www.youtube.com/embed/_vK-lkZNxKA"
+                            title="her smile was everything 🥹💕 #rizz #shorts" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                                <div><p>Change This one<br>YouTube Setting Now!</p></div>
+                                  <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>1.7M views</p>
+                    </div>  
+                      <div>
+                       <div class="vid2">
+                        <iframe width="200" height="320" src="https://www.youtube.com/embed/4Fg_Z0MvMNo"
+                            title="IShowSpeed shocked olympics Winner 🤯🥶" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                                <div><p>She was deaf😊💕<br>#rizz</p></div>
+                                  <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>1.3M views</p>
+                    </div>  
+                    </div>
+                            
+                      <div class="vid2">
+                       <iframe width="200" height="320" src="https://www.youtube.com/embed/Kh5yNc_itjE"
+                            title="Tom Holland Reacts To Viral Videos part 11 #tomholland #funny #reaction #memes"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                                <div><p>New Update😂💪<br>#recommended</p></div>
+                                  <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>4.5M views</p>
+                    </div>  
+                     <div class="vid4">
+                     <iframe width="200" height="320" src="https://www.youtube.com/embed/Jbc-zff9_zc" title="THE ORIGINAL UNEDITED AURA FARMER 👑🌊 THE REAPER #youtubeshorts #trendingnow #viral #aura #pacujalur" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                                <div><p>THE ORIGINAL <br> UNITED AURA...</p></div>
+                                  <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>10M views</p>
+                    </div>  
+                     <div class="vid5">
+                        <iframe width="200" height="320" src="https://www.youtube.com/embed/yl5Ggk3nmOU"
+                            title="Why is South Africa like this? #travel #capetown" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                                <div><p>I Tried Turkish oil WrestlingTR🐕...</p></div>
+                                  <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>12M views</p>
+                    </div>  
+                </div>
+                <!-- <div class="and"></div> -->
+                 <!-- <div class="que"> -->
+                      <div class="qye">
+                    <div class="vid1">
+                        <iframe width="340" height="250" src="https://www.youtube.com/embed/J6WwG5HX588"
+                            title="MrBeast Hit 1 Subscriber!" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/ashi.png" alt="">
+                            <p>When MrBeast Hit 1 <br>Subscriber!</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Mr Beast</p>
+                             <p>18M views. 2days ago</p>
+                            
+                    </div>
+                    <div class="vid2">
+                        <iframe width="340" height="250" src="https://www.youtube.com/embed/rjVNJ2JyO5k"
+                            title="When Your BestFriend shock You!" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/person.png" alt="">
+                            <p>When Your Best Friend<br>Shock You!</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Best Friend</p>
+                             <p>12M views.5days ago</p>
+                    </div>
+                    <div class="vid3">
+                        <iframe width="340" height="250" src="https://www.youtube.com/embed/buskENGvL3c"
+                            title="How I Got 1000 Subscribers and 11,000 Watch Hours in 7 Days | Just with ONE Click"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/boy-imag.png" alt="">
+                            <p>How I Got 1000 subscribers<br>and 11,000 watch...</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Skinny comics</p>
+                             <p>18M views. 1 day ago</p>
+                    </div>
+                </div>
+                 <div class="qye">
+                    <div class="vid1">
+                        <iframe width="340" height="250" src="https://www.youtube.com/embed/qCTo5kFMvm0" title="HAKUNA MATATA | MR MACARONI | QUEEN DOLLAR | MZ ENE | BRO BOUCHE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/MACARONI.png" alt="">
+                            <p>Mr Macaroni Get <br> in touch with Hakuna Matata...</div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Mr Macaroni</p>
+                             <p>28M views. 3 days ago</p>
+                            
+                    </div>
+                    <div class="vid2">
+                       <iframe width="340" height="250" src="https://www.youtube.com/embed/QpDrU72zeNY" title="iShowSpeed Gets A ONE MILLION DOLLAR DONATION 😂" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/boy-imag.png" alt="">
+                            <p>iShowSpeed Gets a one<br>million dollar....</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Speed Bokins</p>
+                             <p>5.8M views.2 years ago</p>
+                    </div>
+                    <div class="vid3">
+                       <iframe width="340" height="250" src="https://www.youtube.com/embed/5CAcaCUlIDs" title="Teaser Operasi Chrono - Cristiano Ronaldo | Garena Free Fire" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/ant.png" alt="">
+                            <p>Teaser Operasi Chrono-Cristiano <br>Garena Free Fire</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Free Fire Malaysia</p>
+                             <p>22M views. 4 years ago</p>
+                 </div>
+                </div>
+                
+                 <div class="qye">
+                    <div class="vid1">
+                        <iframe width="340" height="250" src="https://www.youtube.com/embed/GVa5CNvLVVU" title="Signing Up For The Indian Military 🇮🇳😂" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/arab.png" alt="">
+                            <p>Signing up for the Indian  Military IN😂</div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Dulla Mulla</p>
+                             <p> 4.4M views. 3 years ago</p>
+                            
+                    </div>
+                    <div class="vid2">
+                      <iframe width="340" height="250" src="https://www.youtube.com/embed/KAUx-CezVI4" title="iShowSpeed Tries To Kiss Lil Nas X" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/boy-imag.png" alt="">
+                            <p>iShowSpeed Tries to  Kiss Lil Nas X</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Speed Boykins</p>
+                             <p>1.9M views.2 years ago</p>
+                    </div>
+                    <div class="vid3">
+                      <iframe width="340" height="250" src="https://www.youtube.com/embed/L3J5DKwiVms" title="Travis Scott - FEIN LIVE @ CIRCUS MAXIMUS MILANO" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/dot white.png" alt="">
+                            <p>Travis Scott- FEIN LIVE@CIRCUS <br>MAXIMUS MILANO</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Mates</p>
+                             <p>1.8M views. 11 months ago</p>
+                 </div>
+                </div>
+                    <div class="qye">
+                    <div class="vid1">
+                        <iframe width="340" height="250" src="https://www.youtube.com/embed/QAPZCRQhHVI" title="Dr. Dre opening for Kendrick Lamar - Not Like Us LIVE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/dog.png" alt="">
+                            <p>Dr. Dre  opening  for Kendrick Lamar-Not Like Us LIVE</div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Sonny</p>
+                             <p> 9.7M views. 1 year ago</p>
+                            
+                    </div>
+                    <div class="vid2">
+                     <iframe width="340" height="250" src="https://www.youtube.com/embed/pDddlvCfTiw" title="CENTRAL CEE FT. LIL BABY - BAND4BAND (MUSIC VIDEO)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/cardigan.png" alt="">
+                            <p>CENRAL CEE FT. LIL BABY- BAND4BAND...</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Central Cee</p>
+                             <p>248M views.1 year ago</p>
+                    </div>
+                    <div class="vid3">
+                      <iframe width="340" height="250" src="https://www.youtube.com/embed/L3J5DKwiVms" title="Travis Scott - FEIN LIVE @ CIRCUS MAXIMUS MILANO" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/burna.png" alt="">
+                            <p>Burna Boy-Grammy Performance 2024</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Burna Boy</p>
+                             <p>4.2M views. 1 year ago</p>
+                 </div>
+                </div>
+                <div class="qye">
+                    <div class="vid1">
+                   <iframe width="340" height="250" src="https://www.youtube.com/embed/xpVfcZ0ZcFM" title="Drake - God&#39;s Plan" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/cat.png" alt="">
+                            <p>Drake- God's Plan</div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Drake</p>
+                             <p> 1.6B views. 7 years ago</p>
+                            
+                    </div>
+                    <div class="vid2">
+                     <iframe width="340" height="250" src="https://www.youtube.com/embed/pRpeEdMmmQ0" title="Shakira - Waka Waka (This Time for Africa) (The Official 2010 FIFA World Cup™ Song)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/Shakira.png" alt="">
+                            <p>Shakira- Waka Waka (This Time for Africa)(The Official FIFA World Cup)</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Shakira</p>
+                             <p>4.2B views.15 years ago</p>
+                    </div>
+                    <div class="vid3">
+                      <iframe width="340" height="250" src="https://www.youtube.com/embed/vHeO-9G5rxo" title="Lamine Yamal - Y QUE FUE? (Don Miguelo)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/monst.png" alt="">
+                            <p>Lamine Yamal-Y QUE FUE? (Don Miguelo)</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Kuervo</p>
+                             <p>61M views. 5 months ago</p>
+                 </div>
+                </div>
+                     <div class="qye">
+                    <div class="vid1">
+                        <iframe width="340" height="250" src="https://www.youtube.com/embed/J6WwG5HX588"
+                            title="MrBeast Hit 1 Subscriber!" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/ashi.png" alt="">
+                            <p>When MrBeast Hit 1 <br>Subscriber!</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Mr Beast</p>
+                             <p>18M views. 2days ago</p>
+                            
+                    </div>
+                    <div class="vid2">
+                        <iframe width="340" height="250" src="https://www.youtube.com/embed/rjVNJ2JyO5k"
+                            title="When Your BestFriend shock You!" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/person.png" alt="">
+                            <p>When Your Best Friend<br>Shock You!</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Best Friend</p>
+                             <p>12M views.5days ago</p>
+                    </div>
+                    <div class="vid3">
+                        <iframe width="340" height="250" src="https://www.youtube.com/embed/buskENGvL3c"
+                            title="How I Got 1000 Subscribers and 11,000 Watch Hours in 7 Days | Just with ONE Click"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/boy-imag.png" alt="">
+                            <p>How I Got 1000 subscribers<br>and 11,000 watch...</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Skinny comics</p>
+                             <p>18M views. 1 day ago</p>
+                    </div>
+                </div>
+                 <div class="qye">
+                    <div class="vid1">
+                        <iframe width="340" height="250" src="https://www.youtube.com/embed/Nn7ygInIrEc"
+                            title="How To Get More Views On YouTube (2025 Update) #seo" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+                            style="border-radius: 20px;  border-radius: 10px;"></iframe>
+                           <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/g-logo.png" alt="">
+                            <p>From drowning to astounding: Ace <br>your next assignment with...</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <div class="gret2">
+                            <div style="margin-left: 45px;"><p>Sponspored.</p></div>
+                            <div><p>Grammarly</p></div>
+                            </div>
+                            <div class="saf">
+                                <div><button class="but1">Watch</button></div>
+                                <div><button class="but2">Learn More</button></div>
+                            </div>
+                    </div>
+                     <div class="vid2">
+                        <iframe width="340" height="250" src="https://www.youtube.com/embed/FX-iHsmlWRE"
+                            title="No Views? No Subscribers? TURN THIS OFF NOW" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/live logo.png" alt="">
+                            <p>Mr Beast Dancing in UK</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Mr. Beast<br>180k watching</p>
+                            <img src="./multimidea/rectangular live.png" alt="">
+                    </div>
+                    <div class="vid3">
+                        <iframe width="340" height="250" src="https://www.youtube.com/embed/Ec18vXsDHYU"
+                            title="Hi Me In 3 Years" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                              <div class="gret">
+                            <div class="gret3">
+                                <img src="./multimidea/v-logo.png" alt="">
+                            <p>The World's Shortest YouTube Shorts</p></div>
+                            <div><span class="material-symbols-outlined">more_vert</span></div>
+                            </div>
+                            <p>Igor</p>
+                            <p>365K views. 4 months ago</p>
+                    </div>
+                </div>
+
+               </div>
+               
+              
+
+            
+             
+             
+    
+    
+</body>
+</html>
